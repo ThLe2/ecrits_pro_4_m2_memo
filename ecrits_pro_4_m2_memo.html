@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le participe passé des verbes pronominaux</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{min-width:120px}@media(max-width:640px){td:first-child{min-width:0}.carte table{display:block;overflow-x:auto;max-width:100%}}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Écrits professionnels 4 <span>/</span> Module 2</div><h1>Le participe passé des verbes pronominaux</h1><p class="sous">Fiche mémo — Essentiellement pronominaux, autonomes, réfléchis et réciproques</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="ecrits_pro_4_M2_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2><span class="num">1 ·</span>Le principe : être, mais on raisonne comme avec avoir</h2>
+<div class="carte">
+<p>Un verbe pronominal se construit avec un pronom réfléchi (me, te, se, nous, vous) : <b>se lever</b>, je me lève, nous nous levons. Aux temps composés, il prend toujours l'auxiliaire <b>être</b> : je me suis levé. Pourtant, son participe passé ne s'accorde pas toujours avec le sujet. Pour décider, on se pose d'abord une question : <b>le pronom a-t-il une fonction ?</b></p>
+<table><thead><tr><th>Cas</th><th>Comment le reconnaître</th><th>L'accord</th></tr></thead><tbody><tr><td><b>Le pronom n'a pas de fonction</b></td><td>Le verbe n'existe qu'à la forme pronominale (s'enfuir), ou il change de sens à cette forme (s'apercevoir de = se rendre compte de).</td><td>Avec le <b>sujet</b> : elles se sont <b>enfuies</b> · elle s'est <b>aperçue</b> de son erreur.</td></tr><tr><td><b>Le pronom a une fonction</b></td><td>Remplacez <b>être</b> par <b>avoir</b> : ils se sont lavés → ils ont lavé <b>eux-mêmes</b>.</td><td>Comme avec <b>avoir</b> : on cherche le COD et sa place (section 4).</td></tr></tbody></table>
+<div class="enc ci"><span class="t">LA MÉTHODE EN DEUX QUESTIONS</span>1. Le verbe existe-t-il sans « se » avec le même sens ? Si non, accord avec le sujet. 2. Si oui, remplacez être par avoir et cherchez le COD : avant le verbe, on accorde avec lui ; après le verbe, ou absent, on n'accorde pas.</div>
+</div>
+<h2><span class="num">2 ·</span>Les verbes essentiellement pronominaux</h2>
+<div class="carte">
+<p>Ils ne s'emploient qu'à la forme pronominale : « enfuir », « absenter » ou « efforcer » n'existent pas seuls. Le pronom n'a pas de fonction : le participe passé s'accorde <b>avec le sujet</b>.</p>
+<table><thead><tr><th>Verbes fréquents</th><th>Exemple accordé</th></tr></thead><tbody><tr><td>s'absenter · s'abstenir · s'accouder · s'acharner · s'avérer</td><td>Les deux conseillères se sont <b>absentées</b> lundi.</td></tr><tr><td>se démener · s'écrier · s'efforcer · s'empresser · s'enfuir</td><td>Nous nous sommes <b>efforcés</b> de vous répondre rapidement.</td></tr><tr><td>s'entraider · s'envoler · s'évader · s'évanouir · s'exclamer</td><td>Les équipes se sont <b>entraidées</b> pendant le pic d'appels.</td></tr><tr><td>s'immiscer · s'emparer · se lamenter · se méfier · se raviser</td><td>La cliente s'est <b>ravisée</b> et a conservé son abonnement.</td></tr><tr><td>se récrier · se réfugier · se souvenir</td><td>Ils se sont <b>souvenus</b> de notre échange.</td></tr></tbody></table>
+<div class="enc al"><span class="t">UNE SEULE EXCEPTION</span><b>S'arroger</b> (s'attribuer un droit) suit la règle du COD : ils se sont <b>arrogé</b> des droits (COD après), les droits qu'ils se sont <b>arrogés</b> (COD avant).</div>
+</div>
+<h2><span class="num">3 ·</span>Les verbes pronominaux autonomes</h2>
+<div class="carte">
+<p>Ils existent aussi sans « se », mais avec un <b>autre sens</b> : apercevoir quelqu'un (le voir brièvement) / <b>s'apercevoir</b> d'une erreur (s'en rendre compte). Le pronom n'a pas de fonction : le participe passé s'accorde <b>avec le sujet</b>.</p>
+<table><thead><tr><th>Verbe</th><th>Sens à la forme pronominale</th><th>Exemple accordé</th></tr></thead><tbody><tr><td>s'apercevoir de</td><td>se rendre compte de</td><td>Elle s'est <b>aperçue</b> de l'oubli.</td></tr><tr><td>s'attendre à</td><td>prévoir, envisager</td><td>Ils ne s'étaient pas <b>attendus</b> à ce retard.</td></tr><tr><td>se douter de</td><td>soupçonner</td><td>Elles ne s'étaient <b>doutées</b> de rien.</td></tr><tr><td>se plaindre de</td><td>exprimer son mécontentement</td><td>Les clients se sont <b>plaints</b> du délai.</td></tr><tr><td>se servir de</td><td>utiliser</td><td>Elle s'est <b>servie</b> du formulaire en ligne.</td></tr><tr><td>se taire</td><td>cesser de parler</td><td>Elles se sont <b>tues</b>.</td></tr><tr><td>s'attaquer à · s'aviser de · se défier de · se départir de · s'échapper de · s'ennuyer de · se jouer de · se moquer de · s'en prendre à · se prévaloir de · se refuser à · se résoudre à · se saisir de</td><td>chacun prend un sens propre</td><td>La direction s'est <b>résolue</b> à changer de prestataire.</td></tr></tbody></table>
+
+</div>
+<h2><span class="num">4 ·</span>Les verbes réfléchis et réciproques : on cherche le COD</h2>
+<div class="carte">
+<p>Quand le verbe existe aussi sans « se » avec le même sens, le pronom a une fonction. Remplacez <b>être</b> par <b>avoir</b>, posez la question « quoi ? » ou « qui ? », puis appliquez la règle d'avoir.</p>
+<table><thead><tr><th>Situation</th><th>Le raisonnement</th><th>L'accord</th></tr></thead><tbody><tr><td><b>Le pronom est COD</b></td><td>Ils se sont <b>vus</b> → ils ont vu qui ? <b>se</b> (eux-mêmes), placé avant.</td><td>Accord avec le pronom, donc avec le sujet : elles se sont <b>vues</b>, ils se sont <b>décidés</b> à signer.</td></tr><tr><td><b>Le COD est placé après le verbe</b></td><td>Ils se sont <b>réparti</b> les tâches → ils ont réparti quoi ? <b>les tâches</b>, placé après. « Se » est COI (à eux).</td><td>Pas d'accord : nous nous sommes <b>procuré</b> un exemplaire du contrat.</td></tr><tr><td><b>Le COD est placé avant le verbe</b></td><td>Les tâches qu'ils se sont <b>réparties</b> → réparti quoi ? <b>qu'</b>, mis pour « les tâches », placé avant.</td><td>Accord avec ce COD : les articles qu'ils se sont <b>achetés</b>.</td></tr><tr><td><b>Le pronom est COI, sans COD</b></td><td>Elles se sont <b>parlé</b> → elles ont parlé <b>à</b> qui ? à elles : COI.</td><td>Pas d'accord : elles se sont <b>parlé</b>, ils se sont <b>succédé</b>, vous vous êtes <b>souri</b>.</td></tr></tbody></table>
+<div class="enc al"><span class="t">LE PIÈGE LE PLUS FRÉQUENT</span>« Je me suis <b>permise</b> de vous écrire » est fautif. On permet <b>à</b> quelqu'un : « me » est COI, et le COD (de vous écrire) est placé après. On écrit : je me suis <b>permis</b> de vous rappeler, elle s'est <b>permis</b> une remarque.</div>
+</div>
+<h2><span class="num">5 ·</span>Les verbes toujours invariables</h2>
+<div class="carte">
+<p>Avec ces verbes, le pronom est toujours COI : on parle <b>à</b>, on plaît <b>à</b>, on succède <b>à</b>. Leur participe passé reste invariable.</p>
+<table><thead><tr><th>Verbes</th><th>Exemple</th></tr></thead><tbody><tr><td>se parler · se sourire · se mentir · se nuire · se ressembler</td><td>Les deux conseillères se sont <b>parlé</b> avant le rendez-vous.</td></tr><tr><td>se succéder · se suffire · se convenir · se téléphoner</td><td>Les réclamations se sont <b>succédé</b> toute la matinée.</td></tr><tr><td>se plaire · se déplaire · se complaire · se rire de</td><td>Elles se sont <b>plu</b> dans leur nouveau service.</td></tr><tr><td>se rendre compte</td><td>Elle s'est <b>rendu</b> compte de l'erreur (le COD « compte » est placé après).</td></tr></tbody></table>
+
+</div>
+<h2><span class="num">6 ·</span>À retenir</h2>
+<div class="carte"><ol class="q"><li>Être en apparence, avoir dans le raisonnement : on remplace être par avoir pour trouver le COD.</li><li>Verbe essentiellement pronominal (s'enfuir, s'absenter) ou autonome (s'apercevoir, se douter) : accord avec le sujet.</li><li>COD placé avant : accord avec lui. COD placé après, ou pronom COI : participe invariable.</li><li>Se parler, se succéder, se plaire, se rendre compte : invariables. Se permettre est invariable quand le COD suit : on n'écrit jamais « je me suis permise de… ».</li></ol></div>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
